@@ -19,6 +19,8 @@ public class Customer {
 		else {
 			System.out.println("A is less than 10");
 		}
+		
+		System.out.println("A is invalid");
 	}
 
 }
